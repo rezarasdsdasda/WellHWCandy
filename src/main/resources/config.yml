@@ -1,0 +1,16 @@
+candy:
+  material: PLAYER_HEAD
+  name: "&#FB0FD4М&#FC0DB1е&#FC0A8Dш&#FD086Aо&#FE0547к &#FF0000к&#FE032Aо&#FD0655н&#FD097Fф&#FC0CAAе&#FB0FD4т"
+  lore:
+    - " &fПредмет, полученный во время"
+    - " &fигры в период Нового года."
+    - " "
+    - " &7Особенности:"
+    - " &#fb0fd4- вы можете обменять предмет"
+    - " &#fb0fd4  на сапфиры (/candy swap)."
+
+sapphires:
+  amount: 10
+
+permission:
+  candy: "candyplugin.use"

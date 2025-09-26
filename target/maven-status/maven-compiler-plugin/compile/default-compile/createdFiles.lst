@@ -1,0 +1,9 @@
+ru\tun1x\module\event\EventManager.class
+ru\tun1x\module\CandyManager.class
+ru\tun1x\utility\HexUtil.class
+ru\tun1x\cmd\MainCommand.class
+ru\tun1x\storage\Config.class
+ru\tun1x\storage\IConfig.class
+ru\tun1x\cmd\candy\CandyCommand.class
+ru\tun1x\WellHWCandy.class
+ru\tun1x\module\event\listeners\CandyListener.class

@@ -1,0 +1,12 @@
+name: WellHWCandy
+version: '1.0'
+main: ru.tun1x.WellHWCandy
+api-version: '1.16'
+author: WellDev
+commands:
+  wellhwcandy:
+  candy:
+
+permissions:
+  wellhwcandy.use:
+    default: true
